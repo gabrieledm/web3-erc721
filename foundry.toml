@@ -1,0 +1,17 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+remappings = [
+    "@openzeppelin-contracts/contracts/=lib/openzeppelin-contracts/contracts/",
+    "foundry-devops/src/=lib/foundry-devops/src/"
+]
+# Needed by DevOpsTools contract
+fs_permissions = [
+    { access = "read", path = "./img" },
+    { access = "read", path = "./broadcast" },
+    { access = "read", path = "./reports" }
+]
+
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
